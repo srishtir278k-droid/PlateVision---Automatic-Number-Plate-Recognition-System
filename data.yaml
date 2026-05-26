@@ -1,0 +1,5 @@
+path: C:/Users/nayan/Downloads/Srishti/computer vision/YOLO_dataset
+train: images/train
+val: images/val
+nc: 1
+names: ['number_plate']
